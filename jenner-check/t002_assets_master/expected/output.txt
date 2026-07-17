@@ -1,0 +1,9 @@
+                                            Cryptocurrency Asset Master Data
+
+  Obs  AssetID  AssetName         MarketCap  MarketDominance  AssetAge  RiskCategory
+    1  BTC      Bitcoin    $500,000,000,000               50        11  Low
+    2  ETH      Ethereum   $200,000,000,000               20         5  Low
+    3  SOL      Solana      $10,000,000,000                1         0  Medium
+    4  ADA      Cardano     $15,000,000,000              1.5         3  Low
+    5  XRP      XRP         $25,000,000,000              2.5         7  Low
+

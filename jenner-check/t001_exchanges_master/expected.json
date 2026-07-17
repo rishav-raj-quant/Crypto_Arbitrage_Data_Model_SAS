@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-07-17T18:30:00Z",
+  "_captured_run_id": "r_38f187461ff04069a18e8e6725ce7974",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote work.exchanges (5 rows, 11 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,19 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.exchanges
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote work.exchanges (5 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC DATASETS library=WORK
+
+WARNING: WARNING: INDEX CREATE on EXCHANGES (AVRO format). Convert to Parquet format for index support. Syntax accepted but no index created.
+WARNING: WARNING: INDEX CREATE on EXCHANGES (AVRO format). Convert to Parquet format for index support. Syntax accepted but no index created.
+NOTE: PROC PRINT data=work.exchanges
+
+NOTE: PROC PRINT completed: 5 observations printed, 11 variables

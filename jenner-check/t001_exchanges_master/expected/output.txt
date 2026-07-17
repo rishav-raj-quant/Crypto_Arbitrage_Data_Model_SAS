@@ -1,0 +1,9 @@
+                                          Cryptocurrency Exchange Master Data
+
+  Obs  ExchangeID  ExchangeName    Country   FeeTier  FeeRate  LaunchDate  HasFiat  EffectiveFee         LastUpdated     Region  ExchangeType
+    1  BIN         Binance       Malta      PRO           0.1   14JUL2017  Y               0.085  01JAN2020:12:00:00  MALTA      Fiat
+    2  COI         Coinbase      USA        VIP           0.5   20JUN2012  Y                0.35  01JAN2020:12:00:00  USA        Fiat
+    3  KRA         Kraken        USA        STANDARD     0.25   28SEP2011  Y                0.25  01JAN2020:12:00:00  USA        Fiat
+    4  FTX         FTX           Bahamas    PRO           0.2   01MAY2019  Y                0.17  01JAN2020:12:00:00  BAHAMAS    Fiat
+    5  BYB         Bybit         Singapore  STANDARD     0.15   11MAR2018  N                0.15  01JAN2020:12:00:00  SINGAPORE  Crypto
+
