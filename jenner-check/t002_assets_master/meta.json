@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_assets_master",
+  "source_file": "Crypto Data Model.sas",
+  "source_blob_sha": "81ef4440f97e0005f8fb8cc87fc16bc199d95b18",
+  "source_commit": "f3fddd9c0f41984401f47a88bef6149ec995035c",
+  "notes": "Section 3 (crypto asset master data): DATALINES-based asset table with market-dominance, asset-age (INTCK), and risk-tier calculated fields, isolated from the full pipeline; LIBNAME arblib redirected to WORK. Added a PROC PRINT for visible output; all calculated-field logic is unchanged from the source."
+}

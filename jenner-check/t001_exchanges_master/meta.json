@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_exchanges_master",
+  "source_file": "Crypto Data Model.sas",
+  "source_blob_sha": "81ef4440f97e0005f8fb8cc87fc16bc199d95b18",
+  "source_commit": "f3fddd9c0f41984401f47a88bef6149ec995035c",
+  "notes": "Section 2 (exchange master data): DATALINES-based exchange table with fee-tier and region calculated fields, isolated from the full pipeline; LIBNAME arblib (C:\\CryptoArb\\Data) redirected to WORK so it runs anywhere. Added a PROC PRINT (the original relies on this feeding later sections) so the bundle has visible output."
+}

@@ -1,0 +1,22 @@
+{
+  "_captured_at": "2026-07-17T18:35:00Z",
+  "_captured_run_id": "r_4b56bba7ac4c4de79d1314e9406b2103",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote work.exchanges (5 rows, 11 columns).",
+    "NOTE: Wrote work.assets (5 rows, 10 columns).",
+    "NOTE: Wrote work.pricefeeds (100 rows, 5 columns).",
+    "NOTE: Table work.arbitrage_opportunities created.",
+    "NOTE: PROC TABULATE",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
